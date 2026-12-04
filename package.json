@@ -1,0 +1,11 @@
+{
+  "name": "maison-doree",
+  "version": "1.0.0",
+  "description": "Luxury patisserie e-commerce experience — pure HTML/CSS/JS, zero dependencies.",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node tests/smoke.test.js"
+  },
+  "license": "MIT"
+}

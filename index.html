@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison Dorée — Luxury Pâtisserie &amp; Bakery</title>
+  <meta name="description" content="Maison Dorée is a luxury pâtisserie crafting artisanal cakes, cupcakes, croissants, cookies and custom celebration cakes. Hand-finished daily by master pastry chefs. Order online for same-day delivery." />
+  <meta name="keywords" content="luxury bakery, artisan cakes, pâtisserie, custom cakes, croissants, cupcakes, macarons, pastry delivery" />
+  <meta name="author" content="Maison Dorée" />
+  <meta name="theme-color" content="#2B1B12" />
+  <link rel="canonical" href="https://maisondoree.example/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Maison Dorée" />
+  <meta property="og:title" content="Maison Dorée — Luxury Pâtisserie &amp; Bakery" />
+  <meta property="og:description" content="Hand-finished luxury pastries, cakes and viennoiserie. Crafted daily by master pastry chefs since 1987." />
+  <meta property="og:url" content="https://maisondoree.example/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Maison Dorée — Luxury Pâtisserie &amp; Bakery" />
+  <meta name="twitter:description" content="Hand-finished luxury pastries, cakes and viennoiserie." />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Maison Dorée",
+    "description": "Luxury pâtisserie and bakery crafting artisanal cakes, viennoiserie and custom celebration cakes since 1987.",
+    "url": "https://maisondoree.example/",
+    "telephone": "+1-212-555-0184",
+    "priceRange": "$$$",
+    "servesCuisine": "Patisserie",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "128 Rue des Délices, Fifth Avenue",
+      "addressLocality": "New York",
+      "addressRegion": "NY",
+      "postalCode": "10028",
+      "addressCountry": "US"
+    },
+    "openingHours": "Mo-Su 07:00-21:00",
+    "acceptsReservations": "True"
+  }
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to main content</a>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <svg class="preloader__mark" viewBox="0 0 120 120" role="presentation">
+        <circle class="preloader__ring" cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="339" stroke-dashoffset="339"/>
+        <path class="preloader__monogram" d="M38 78 V46 l22 22 22-22 v32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p class="preloader__word">MAISON&nbsp;DORÉE</p>
+      <p class="preloader__sub">pâtisserie fine&nbsp;·&nbsp;est. 1987</p>
+    </div>
+  </div>
+
+  <div class="page-curtain" id="pageCurtain" aria-hidden="true">
+    <span class="page-curtain__panel"></span>
+    <span class="page-curtain__panel"></span>
+    <span class="page-curtain__panel"></span>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__dot"></span>
+    <span class="cursor__ring"></span>
+  </div>
+
+  <header class="nav" id="navbar">
+    <div class="nav__inner">
+      <button class="nav__burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav__links nav__links--left" aria-label="Primary">
+        <a href="#/" data-nav="home" class="nav__link">Home</a>
+        <a href="#/shop" data-nav="shop" class="nav__link">Collections</a>
+        <a href="#/shop?category=custom-cakes" data-nav="custom" class="nav__link">Custom Cakes</a>
+      </nav>
+
+      <a href="#/" class="nav__brand" aria-label="Maison Dorée — home">
+        <svg viewBox="0 0 120 120" class="nav__mark" aria-hidden="true">
+          <circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-width="2" opacity=".55"/>
+          <path d="M38 80 V44 l22 24 22-24 v36" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="nav__brandText">Maison<em>Dorée</em></span>
+      </a>
+
+      <nav class="nav__links nav__links--right" aria-label="Secondary">
+        <a href="#offers" class="nav__link" data-scroll>Offers</a>
+        <a href="#story" class="nav__link" data-scroll>Our Story</a>
+        <a href="#contact" class="nav__link" data-scroll>Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="nav__cart" id="cartButton" aria-label="Open shopping cart" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M6 8h12l-1.2 11.2a1.8 1.8 0 0 1-1.8 1.6H9a1.8 1.8 0 0 1-1.8-1.6L6 8Z" stroke-linejoin="round"/>
+            <path d="M9 10V7a3 3 0 0 1 6 0v3" stroke-linecap="round"/>
+          </svg>
+          <span class="nav__cartBadge" id="cartBadge" aria-live="polite" aria-label="Items in cart">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav aria-label="Mobile">
+        <a href="#/" data-nav="home" class="mobile-menu__link"><span>01</span>Home</a>
+        <a href="#/shop" data-nav="shop" class="mobile-menu__link"><span>02</span>Collections</a>
+        <a href="#/shop?category=cakes" class="mobile-menu__link"><span>03</span>Cakes</a>
+        <a href="#/shop?category=custom-cakes" class="mobile-menu__link"><span>04</span>Custom Cakes</a>
+        <a href="#offers" data-scroll class="mobile-menu__link"><span>05</span>Offers</a>
+        <a href="#story" data-scroll class="mobile-menu__link"><span>06</span>Our Story</a>
+        <a href="#contact" data-scroll class="mobile-menu__link"><span>07</span>Contact</a>
+      </nav>
+      <p class="mobile-menu__foot">128 Rue des Délices, New York · +1 (212) 555-0184</p>
+    </div>
+  </header>
+
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <div class="search-overlay__box" role="dialog" aria-modal="true" aria-label="Search products">
+      <input type="search" id="searchInput" placeholder="Search croissants, cakes, macarons…" aria-label="Search products" autocomplete="off" />
+      <div class="search-overlay__results" id="searchResults" role="listbox" aria-label="Search results"></div>
+    </div>
+  </div>
+
+  <main id="app" class="app" tabindex="-1"></main>
+
+  <footer class="footer" id="contact"></footer>
+
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-drawer__scrim" data-close-cart></div>
+    <section class="cart-drawer__panel">
+      <header class="cart-drawer__head">
+        <h2>Your Basket <span id="cartDrawerCount"></span></h2>
+        <button class="icon-btn" data-close-cart aria-label="Close cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+      <div class="cart-drawer__body" id="cartDrawerBody"></div>
+      <footer class="cart-drawer__foot" id="cartDrawerFoot"></footer>
+    </section>
+  </aside>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="false"></div>
+
+  <div class="quickview" id="quickview" role="dialog" aria-modal="true" aria-label="Product preview" aria-hidden="true"></div>
+
+  <script src="js/art.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/pages-shop.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/checkout.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
